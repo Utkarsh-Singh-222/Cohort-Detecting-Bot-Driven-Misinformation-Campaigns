@@ -24,7 +24,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 from datetime import timedelta
 
-DATA_PATH = "data/sample_posts.csv"
+DATA_PATH = "sample_posts.csv"
 GRAPH_OUT = "outputs/cluster_graph.png"
 CSV_OUT = "outputs/flagged_clusters.csv"
 
